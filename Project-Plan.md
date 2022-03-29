@@ -1,43 +1,43 @@
-The project folder structure is planned as the following:
-* Code
-* Data
-** Trimmed Data
----Figures
---Assembled sequences
----Figures
---Contigs
----Figures
---Bins
----Figures
+The project folder structure is planned as the following:  
+-Code    
+-Data    
+--Trimmed Data  
+    ---Figures  
+--Assembled sequences  
+    ---Figures  
+--Contigs  
+    ---Figures  
+--Bins  
+    ---Figures  
 
 ***
 ## Week 1:
 
-* Quality control of untrimmed data --> FastQC
-* Trimming of untrimmed sequences (RNA+DNA) --> Trimmomatics
-* Quality control of trimmed data --> FastQC
-* Metagenome assembly --> Megahit 
+* Quality control of untrimmed data --> FastQC _~15 min_
+* Trimming of untrimmed sequences (RNA+DNA) --> Trimmomatics _~20-30 min(2 cores)_
+* Quality control of trimmed data --> FastQC _~15 min(2 cores)_
+* Metagenome assembly --> Megahit  _~6 hours(2 cores)_
 
 ***
 
 ## Week 2:
-* Assembly evaluation --> metaQuast 
-* Do binning --> Metabat
+* Assembly evaluation --> metaQuast _~45 min(2 cores)_
+* Do binning --> Metabat _~25-30 min(2 cores)
 
 ***
 
 ## Week 3:
 
-* Evaluation of binning --> CheckM
-* Bin annotation --> Prokka(structural/functional) + EggNOGmapper(functional)
-* RNA mapping to bins --> BWA
+* Evaluation of binning --> CheckM _~2 h(2 cores)_
+* Bin annotation --> Prokka(structural/functional) _1 h(2 cores)_
+* RNA mapping to bins --> BWA _~4-6 h(2 cores)_
 
 ***
 
 ## Week 4:
 
-* Check the coverage --> SAMtools
-* Phylogenetic placement -->Phyloplan
+* Check the coverage --> SAMtools 
+* Phylogenetic placement -->Phyloplan _~6 h(2 cores)_
 
 ***
 
