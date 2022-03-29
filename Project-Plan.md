@@ -1,7 +1,7 @@
 The project folder structure is planned as the following:
-- Code
--Data
---Trimmed Data
+* Code
+* Data
+** Trimmed Data
 ---Figures
 --Assembled sequences
 ---Figures
