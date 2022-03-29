@@ -43,18 +43,32 @@ The project folder is organized as the following:
 
 ## Week 5:
 
-* Extra analyses
+* Extra analyses:
+> * Abundance of different organisms/bins.
+> * Refine taxonomic ID of assembled genomes.
+> * Metabolic pathway reconstructions for chosen bins
+> * Analysis of expression data of chosen gene groups (i.e: respiratory genes, genes involved in carbohydrate metabolism, etc).
+> * Comparisons across bins (pathways, expression certain genes groups, etc).
+> * Comparative genomics of bins
+> * Ortholog gene clustering of bins
+
  
 ***
 
 ## Week 6:
+
+* Extra Analyses.
+
+***
+
+## Week 7:
 
 * Finalizing the analyses.
 * Report writing.
 
 ***
 
-## Week 7:
+## Week 8:
 
 * Preparation for the presentation.
 
