@@ -1,1 +1,1 @@
-The aim
+The aim of the project is to investigate the metabolic roles of uncultivated bacterioplanktons in the Northern Gulf of Mexico "Dead Zone". In order to achieve this goal,  a subset of the paper [Thrash et al.,2017](https://journals.asm.org/doi/10.1128/mBio.01017-17) is going to be used. The evaluation process is going to be carried out for samples from "Dead Zone" and normal zone as control. The main conclusion of the project is going to be made after comparing the highly expressed genes in two different sample group.
