@@ -1,4 +1,4 @@
-The project folder structure is planned as the following:  
+The project folder is organized as the following:  
 -Code    
 -Data    
 --Trimmed Data  
