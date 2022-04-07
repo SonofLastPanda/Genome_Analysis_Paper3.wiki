@@ -10,4 +10,8 @@ Below is the preliminary list of softwares to use or already used in the project
 | Prokka      | Bins                          | Annotation of Bins                |
 | BWA         | Bins and RNA Sequence         | RNA mapping to bins               |
 | SAMTools    | RNA map to bins               | Check the coverage                |
-| Phyloplan   | DNA Sequences                 | Phylogenetic placement            |
+| Phyloplan   | DNA Sequences                 | Phylogenetic placement            |   
+   
+   
+The scripts are going to be named as in the following scheme:   
+Software-Name_Goal_Step#.sh (e.g. megahit_assembly_3.sh)
