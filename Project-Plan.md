@@ -1,7 +1,11 @@
 The project folder is organized as the following:  
 -Code    
 -Data    
+--FastQC Evaluations  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;---Figures  
 --Trimmed Data  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;---Figures  
+--MetaQuast Evaluations     
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;---Figures  
 --Assembled sequences  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;---Figures  
