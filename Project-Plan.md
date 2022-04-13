@@ -26,6 +26,7 @@ The project folder is organized as the following:
 
 ## Week 2:
 * Assembly evaluation --> metaQuast _~45 min(2 cores)_
+* Create depth file for binning process --> BWA+Metabat _2 h(2 cores)_
 * Do binning --> Metabat _~25-30 min(2 cores)_
 
 ***
