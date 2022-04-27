@@ -42,23 +42,23 @@
 
 * Untrimmed RNA:
     - D1  
- <p>
+    <p>
     <img src="https://user-images.githubusercontent.com/41624456/165538574-f2b4a15a-8ee7-4dd8-b5be-ef97fbbff36e.png" alt="D1_1_perbase" 
       width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165538579-8bbe068b-4c8b-4b49-ba94-303cdb52d283.png" alt="D1_1_pertile" 
       width="45%"/>
     </p>  
     <p align = "center">
      Image 5 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of forward read.</strong>
-     </p>   
-       <p>
+    </p>   
+    <p>
     <img src="https://user-images.githubusercontent.com/41624456/165539280-fb9b1489-48d5-4f90-acc1-b1f4cf8eacc2.png" alt="D1_2_perbase" 
       width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165539283-de9fba45-f688-40f3-8645-343f77fb6fba.png" alt="D1_2_pertile" 
       width="45%"/>
     </p>  
     <p align = "center">
      Image 6 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of reverse read.</strong> 
-     </p>
-
+    </p>    
+  
     - D3  
   <p>
     <img src="https://user-images.githubusercontent.com/41624456/165539616-6e6659c1-2841-4719-bb33-0ab5dd9c2d3e.png" alt="D3_1_perbase" 
