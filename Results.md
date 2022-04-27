@@ -29,7 +29,7 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 1 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of forward read.</strong>
+     Image 3 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of forward read.</strong>
      </p>   
        <p>
     <img src="https://user-images.githubusercontent.com/41624456/165535685-3dd7a20c-4fd2-45ba-bea6-603f8e8bf08e.png" alt="D3_2_perbase" 
@@ -37,9 +37,42 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 2 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of reverse read.</strong> 
+     Image 4 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of reverse read.</strong> 
      </p>
 
+* Untrimmed RNA:
+    - D1  
+ <p>
+    <img src="https://user-images.githubusercontent.com/41624456/165538574-f2b4a15a-8ee7-4dd8-b5be-ef97fbbff36e.png" alt="D1_1_perbase" 
+      width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165538579-8bbe068b-4c8b-4b49-ba94-303cdb52d283.png" alt="D1_1_pertile" 
+      width="45%"/>
+    </p>  
+    <p align = "center">
+     Image 5 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of forward read.</strong>
+     </p>   
+       <p>
+    <img src="https://user-images.githubusercontent.com/41624456/165539280-fb9b1489-48d5-4f90-acc1-b1f4cf8eacc2.png" alt="D1_2_perbase" 
+      width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165539283-de9fba45-f688-40f3-8645-343f77fb6fba.png" alt="D1_2_pertile" 
+      width="45%"/>
+    </p>  
+    <p align = "center">
+     Image 6 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of reverse read.</strong> 
+     </p>
 
-
-
+    - D3  
+  <p>
+    <img src="https://user-images.githubusercontent.com/41624456/165539616-6e6659c1-2841-4719-bb33-0ab5dd9c2d3e.png" alt="D3_1_perbase" 
+      width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165539623-16c0d853-497c-4151-b683-bc0dc415148c.png" alt="D3_1_pertile" 
+      width="45%"/>
+    </p>  
+    <p align = "center">
+     Image 7 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of forward read.</strong>
+     </p>   
+       <p>
+    <img src="https://user-images.githubusercontent.com/41624456/165539627-ef6a3976-f6bd-489e-87bf-586b59be1b0c.png" alt="D3_2_perbase" 
+      width="45%"/> <img src="https://user-images.githubusercontent.com/41624456/165539630-f21f2e0e-21fe-42f3-9ada-a0a3d1908889.png" alt="D3_2_pertile" 
+      width="45%"/>
+    </p>  
+    <p align = "center">
+     Image 8 - <strong>Graphs of Per Base Sequence Quality and Per Tile Sequence Quality evaluations of reverse read.</strong> 
+     </p>
