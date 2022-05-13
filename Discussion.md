@@ -1,0 +1,3 @@
+## Preprocessing of Raw Data:
+Before starting the project, the first step was to evaluate the raw data. According to the [FastQC evaluation,](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Results#1-fastqc-results), trimmed DNA from both samples D1 and D3 seem to be qualified enough to progress with, however, the same comment cannot be made about RNA data, therefore, it needed to be trimmed before moving on. Trimming software, Trimmomatic has been used with the following parameters:  
+`LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36`
