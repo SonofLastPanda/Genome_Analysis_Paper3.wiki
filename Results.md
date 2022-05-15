@@ -21,7 +21,7 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 3 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
+     Image 2 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
      </p>   
 
 * Untrimmed RNA:
@@ -32,7 +32,7 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 5 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
+     Image 3 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
     </p>      
   
     - D3  
@@ -42,7 +42,7 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 7 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
+     Image 4 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
      </p>   
 
  
@@ -64,7 +64,7 @@
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 7 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
+     Image 6 - <strong>Graphs of Per Base Sequence Quality evaluation of forward(left) and reverse(right) reads.</strong>
      </p>    
 
 ---
@@ -76,7 +76,7 @@
 <img src="https://user-images.githubusercontent.com/41624456/166688154-a685a0c8-5ecc-4ab5-8196-f4050e83baec.png" alt="D1_Eval_Stat" width="35%" />
 </p>
 <p align="center">
-Image 9 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89318 contigs are found by Megahit. Only one reference genome is aligned with contigs(Synechococcus_sp._RCC307), the majority is not aligned.
+Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89318 contigs are found by Megahit. Only one reference genome is aligned with contigs(Synechococcus_sp._RCC307), the majority is not aligned.
 </p>
 
 
@@ -87,7 +87,7 @@ Image 9 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
     <img src="https://user-images.githubusercontent.com/41624456/166682035-cdb4ce5a-7e28-4531-9096-f3925e018588.png" alt="50000_Contig" width="32%"/>
 </p>  
     <p align = "center">
-     Image 10 - <strong>MetaQuast Evaluation of D3 Sample with Statistics.</strong> 87802 contigs are found by Megahit. Although there are more reference genomes aligned with contigs than D1 sample, still the majority of them could not be aligned. However, the largest contigs are from two reference genomes, Thioalkalivibrio_sp._ALJ17 and Thioalkalivibrio_sulfidiphilus_HL_EbGr7. Most of the aligned contigs have smaller total length than 50000 bases. 
+     Image 8 - <strong>MetaQuast Evaluation of D3 Sample with Statistics.</strong> 87802 contigs are found by Megahit. Although there are more reference genomes aligned with contigs than D1 sample, still the majority of them could not be aligned. However, the largest contigs are from two reference genomes, Thioalkalivibrio_sp._ALJ17 and Thioalkalivibrio_sulfidiphilus_HL_EbGr7. Most of the aligned contigs have smaller total length than 50000 bases. 
      </p>  
 
 
