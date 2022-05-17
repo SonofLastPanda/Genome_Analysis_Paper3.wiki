@@ -209,3 +209,44 @@ Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
 | 28 	| 201 	| 1319 	| 2 	| 31 	|
 | 29 	| 54 	| 1586 	| 1 	| 43 	|
 | 30 	| 220 	| 2722 	| 1 	| 46 	|
+
+## 5) Phylogenetic Placement:  
+
+* D1:  
+
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862384-44187f7e-d2d3-40c9-be67-6f35ad0125b8.png" alt="bin1_bin7" 
+      width="45%"/> 
+     </p>
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862389-cf1a838a-21f7-4724-a23d-fcffd3acda23.png" alt="bin2_bin9" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862394-5669c106-9498-492a-85df-a7af49d699b6.png" alt="bin3_bin10_bin11_bin8_bin15_bin17" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862396-837b86dd-d7d3-4aef-8246-72d75c8fe2f6.png" alt="bin4" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862373-a7a1a0f9-8711-405a-aba2-51eb8bc3025f.png" alt="bin5" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/168862381-a139b8a3-a7ab-4271-a279-f2ad71ab436f.png" alt="bin6_bin13" 
+      width="45%"/> 
+     </p>
+    <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/168862383-df05e5c9-25cb-4644-ab22-e9b822642b42.png" alt="bin12_bin14_bin16" 
+      width="45%"/>
+    </p>  
+    <p align = "center">
+     Image 1 - <strong>Phylogenetic placement of D1 Sample</strong> The phylogenetic placements of Bin1-Bin7, Bin2-Bin9, Bin3-Bin8-Bin10-Bin11-Bin15-Bin17, Bin4, Bin5, Bin6-Bin13, Bin12-Bin14-Bin16 are shown in the images respectively.
+     </p>    
+
+
+
+
+
