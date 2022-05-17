@@ -243,10 +243,26 @@ Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
       width="45%"/>
     </p>  
     <p align = "center">
-     Image 1 - <strong>Phylogenetic placement of D1 Sample</strong> The phylogenetic placements of Bin1-Bin7, Bin2-Bin9, Bin3-Bin8-Bin10-Bin11-Bin15-Bin17, Bin4, Bin5, Bin6-Bin13, Bin12-Bin14-Bin16 are shown in the images respectively.
+     Image 9 - <strong>Phylogenetic placement of D1 Sample</strong> The phylogenetic placements of Bin1-Bin7, Bin2-Bin9, Bin3-Bin8-Bin10-Bin11-Bin15-Bin17, Bin4, Bin5, Bin6-Bin13, Bin12-Bin14-Bin16 are shown in the images respectively.
      </p>    
 
+## 6) Gene Counts in Each Bin: 
 
+<p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/168889184-891ef6f6-cec2-4dbc-ae57-cf15586e70ec.png" alt="D1_Bins" 
+      width="45%"/>
+    </p>
+  <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/168889188-f6221cb0-bcd2-401d-b43e-b1f6dd47232b.png" alt="D3_Bins" 
+      width="45%"/>
+    </p>   
+     <p align = "center">
+     Image 9 - <strong>Gene Counts in Different Bins in D1 (top) and D3(bottom) samples.</strong>
+     </p>
 
+   
+   
+ 
+ 
 
 
