@@ -31,4 +31,34 @@ This bin is placed with _Solirubrobacterales_ family by Phylophlan, and has expr
 
 As also the name suggests, this protein is mostly involved with synthesis pathways.
 
+## 2) Analysis of expression data of chosen gene groups:  
+For this analysis, I have chosen two genes that belongs to two different gene groups, and also expressed differently according to HTSeq analysis. One of the genes is Plastocyanin, which is involved in photosynthesis and mostly expressed in D3 samples, and the other one is Chaperone protein DnaK, which takes part in DNA replication, and mostly expressed in D1 sample. I wanted to see the expression difference of these genes in two samples.
 
+### Plastocyanin:  
+I started with Plastocyanin, and I tried to find the gene count in D1 sample bins. Plastocyanin is annotated and expressed in the following bins with the following gene counts:  
+Bin3: 0  
+Bin4: 763  
+Bin6: 183  
+Bin7: 1  
+Bin8: 753  
+
+Although the numbers for Bin4 and Bin8 seem to be high, "hypothetical protein" for Bin4 and NAD(P)H-quinone oxidoreductase subunit I(chloroplastic) gene for Bin8 has been expressed more than Plastocyanin, and the numbers are relatively small for Bin183 and almost no Plastocyanin is expressed for Bin7 and Bin3.  
+
+### Chaperone protein DnaK:  
+
+Following are the bins that Prokka has anotated the protein in, and they are expressed with the following gene counts:  
+Bin4: 95  
+Bin5: 144  
+Bin8: 6  
+Bin11: 2  
+Bin15: 32  
+Bin22: 14  
+Bin23: 96  
+Bin25: 29  
+Bin26: 11  
+Bin27: 5  
+Bin28: 195  
+Bin29: 83  
+Bin30: 4  
+
+Here the numbers are more meaningful since this protein takes part in DNA replication, which eventually leads to cell division, and this process happens in all prokaryotes as well, therefore, increased numbers might mean that that organism is either going through a cell division or preparing for it.
