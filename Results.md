@@ -210,7 +210,63 @@ Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
 | 29 	| 54 	| 1586 	| 1 	| 43 	|
 | 30 	| 220 	| 2722 	| 1 	| 46 	|
 
-## 5) Phylogenetic Placement:  
+## 5) Mapping Evaluation: 
+
+Following tables shows the maximum coverage and average coverage percentage in D1 and D3 samples.  
+| D1 Bin_ID 	| Contig ID 	| Coverage % 	| Average Coverage % 	|
+|---	|---	|---	|---	|
+| 1 	| k105_124978 	| 92.1344 	| 10.96 	|
+| 2 	| k105_13964 	| 48.31 	| 11.89 	|
+| 3 	| k105_7617 	| 23.68 	| 8.45 	|
+| 4 	| k105_8402 	| 94.56 	| 40.02 	|
+| 5 	| k105_110195 	| 30.29 	| 3.54 	|
+| 6 	| k105_72857 	| 94.09 	| 49.25 	|
+| 7 	| k105_57907 	| 57.34 	| 16.96 	|
+| 8 	| k105_39896 	| 88.15 	| 29.42 	|
+| 9 	| k105_64302 	| 55.32 	| 16.66 	|
+| 10 	| k105_18137 	| 36.73 	| 5.07 	|
+| 11 	| k105_19389 	| 77.90 	| 17.23 	|
+| 12 	| k105_50066 	| 44.66 	| 8.66 	|
+| 13 	| k105_105010 	| 90.72 	| 18.92 	|
+| 14 	| k105_142906 	| 36.30 	| 2.27 	|
+| 15 	| k105_125332 	| 28.70 	| 2.82 	|
+| 16 	| k105_13260 	| 60.77 	| 4.79 	|
+| 17 	| k105_140908 	| 59.97 	| 13.96 	|
+
+| D3 Bin_ID 	| Contig ID 	| Coverage % 	| Average Coverage % 	|
+|---	|---	|---	|---	|
+| 1 	| k105_71677 	| 41.4919 	| 10.844 	|
+| 2 	| k105_13560 	| 52.8897 	| 9.17503 	|
+| 3 	| k105_89277 	| 56.7005 	| 3.38428 	|
+| 4 	| k105_39689 	| 70.7982 	| 9.09653 	|
+| 5 	| k105_50368 	| 23.8422 	| 10.9508 	|
+| 6 	| k105_49458 	| 87.2615 	| 14.5875 	|
+| 7 	| k105_172065 	| 72.4892 	| 12.2901 	|
+| 8 	| k105_128395 	| 58.3544 	| 11.4148 	|
+| 9 	| k105_60242 	| 12.9803 	| 1.42509 	|
+| 10 	| k105_57248 	| 82.1581 	| 47.4316 	|
+| 11 	| k105_48279 	| 29.6185 	| 3.21247 	|
+| 12 	| k105_45314 	| 58.2735 	| 8.78175 	|
+| 13 	| k105_6550 	| 91.5607 	| 53.687 	|
+| 14 	| k105_26973 	| 10.3388 	| 0.915347 	|
+| 15 	| k105_4279 	| 33.5159 	| 8.60451 	|
+| 16 	| k105_4153 	| 70.2095 	| 11.0377 	|
+| 17 	| k105_34933 	| 88.456 	| 26.9065 	|
+| 18 	| k105_164566 	| 13.3379 	| 2.04384 	|
+| 19 	| k105_54290 	| 64.226 	| 5.37133 	|
+| 20 	| k105_172067 	| 39.0474 	| 9.0341 	|
+| 21 	| k105_162653 	| 18.8279 	| 1.945 	|
+| 22 	| k105_95971 	| 23.2437 	| 5.7844 	|
+| 23 	| k105_45308 	| 57.8132 	| 10.6387 	|
+| 24 	| k105_6177 	| 93.35 	| 45.6568 	|
+| 25 	| k105_125051 	| 90.0699 	| 26.9335 	|
+| 26 	| k105_28795 	| 34.2834 	| 1.75691 	|
+| 27 	| k105_110495 	| 23.1162 	| 1.67962 	|
+| 28 	| k105_41380 	| 63.8767 	| 12.5936 	|
+| 29 	| k105_137942 	| 42.2759 	| 11.0855 	|
+| 30 	| k105_61603 	| 11.4172 	| 0.730216 	|
+
+## 6) Phylogenetic Placement:  
 
 * D1:  
 
@@ -246,7 +302,7 @@ Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
      Image 9 - <strong>Phylogenetic placement of D1 Sample</strong> The phylogenetic placements of Bin1-Bin7, Bin2-Bin9, Bin3-Bin8-Bin10-Bin11-Bin15-Bin17, Bin4, Bin5, Bin6-Bin13, Bin12-Bin14-Bin16 are shown in the images respectively.
      </p>    
 
-## 6) Gene Counts in Each Bin: 
+## 7) Gene Counts in Each Bin: 
 
 <p align="center">
      <img src="https://user-images.githubusercontent.com/41624456/168889184-891ef6f6-cec2-4dbc-ae57-cf15586e70ec.png" alt="D1_Bins" 
@@ -257,7 +313,7 @@ Image 7 - <strong>MetaQuast Evaluation of D1 Sample with Statistics.</strong> 89
       width="45%"/>
     </p>   
      <p align = "center">
-     Image 9 - <strong>Gene Counts in Different Bins in D1 (top) and D3(bottom) samples.</strong>
+     Image 10 - <strong>Gene Counts in Different Bins in D1 (top) and D3(bottom) samples.</strong>
      </p>
 
    
