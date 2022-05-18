@@ -5,4 +5,5 @@ Welcome to the Paper 3: [Metabolic Roles of Uncultivated Bacterioplankton Lineag
 [Project Plan](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Project-Plan)   
 [Softwares Used](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Sofwares-Used)   
 [Results](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Results)  
-[Discussion](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Discussion)   
+[Discussion](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Discussion)  
+[Extra Analyses](https://github.com/SonofLastPanda/Genome_Analysis_Paper3/wiki/Extra-Analyses) 
