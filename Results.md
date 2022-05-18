@@ -302,6 +302,62 @@ Following tables shows the maximum coverage and average coverage percentage in D
      Image 9 - <strong>Phylogenetic placement of D1 Sample</strong> The phylogenetic placements of Bin1-Bin7, Bin2-Bin9, Bin3-Bin8-Bin10-Bin11-Bin15-Bin17, Bin4, Bin5, Bin6-Bin13, Bin12-Bin14-Bin16 are shown in the images respectively.
      </p>    
 
+* D3:
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169153886-148f4753-5cdd-4131-bcf6-62bf40fb766d.png" alt="Bin1-Bin3-Bin28-Bin29" 
+      width="45%"/> 
+     </p>
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169155286-55921516-2d99-42ed-bff6-6393f9dbb26a.png" alt="Bin2-Bin9-Bin12-Bin15-Bin23" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169153888-6b860221-55e7-46e3-bc92-7f71b4762656.png" alt="Bin4" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169153889-406562ba-87d4-4b00-990e-6922fb6fb986.png" alt="Bin5-Bin14-Bin20" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169153891-ab4bdc07-5632-4e67-a223-13e826a16038.png" alt="Bin6-Bin7-Bin16" 
+      width="45%"/>
+    </p> 
+    <p align="center">
+    <img src="https://user-images.githubusercontent.com/41624456/169153894-712adcbb-4064-49a7-8812-bbbd86ddfc93.png" alt="Bin10-Bin13-Bin17-Bin24-Bin25" 
+      width="45%"/> 
+     </p>
+    <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153896-a1457060-20e7-4b68-8b12-ba29aa7b12f4.png" alt="Bin11-Bin19" 
+      width="45%"/>
+    </p>  
+    <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153897-299430c3-2b14-4245-89fc-e35bd0d01798.png" alt="Bin18" 
+      width="45%"/>
+    </p> 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153898-e03491ab-9fee-41b9-a737-ce973b40c9c2.png" alt="Bin21" 
+      width="45%"/>
+    </p> 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153900-c4d11c3c-fccd-4332-95af-40c83c3fd36c.png" alt="Bin22" 
+      width="45%"/>
+    </p> 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153903-7df2d4cd-7099-4941-a17d-48c010ea4539.png" alt="Bin26" 
+      width="45%"/>
+    </p> 
+   <p align="center">
+     <img src="https://user-images.githubusercontent.com/41624456/169153907-6e35914a-ce58-4d5e-bb6b-518b841ba88f.png" alt="Bin27-Bin30" 
+      width="45%"/>
+    </p> 
+    <p align = "center">
+     Image 10 - <strong>Phylogenetic placement of D3 Sample</strong> The phylogenetic placements of Bin1-Bin3-Bin28-Bin29, Bin2-Bin8-Bin9-Bin12-Bin15-Bin23,Bin4, Bin5-Bin14-Bin20, Bin6-Bin7-Bin16, Bin10-Bin13-Bin17-Bin24-Bin25, Bin11-Bin19, Bin18, Bin21, Bin22, Bin26, Bin27-Bin30 are shown in the images respectively.
+     </p>    
+
+
+
 ## 7) Gene Counts in Each Bin: 
 
 <p align="center">
@@ -313,12 +369,12 @@ Following tables shows the maximum coverage and average coverage percentage in D
       width="45%"/>
     </p>   
      <p align = "center">
-     Image 10 - <strong>Gene Counts in Different Bins in D1 (top) and D3(bottom) samples.</strong>
+     Image 11 - <strong>Gene Counts in Different Bins in D1 (top) and D3(bottom) samples.</strong>
      </p>
 
    
    
  
- 
+
 
 
